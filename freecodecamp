@@ -1,0 +1,27 @@
+
+console.log("Hello! I'm your coding fun fact guide!");
+
+let botName = "Roger";
+let botLocation = "Elm's Street";
+let favoriteLanguage = "JavaScript";
+
+const botIntroduction = "My name is " + botName + " and I live on " + botLocation + ".";
+console.log(botIntroduction);
+
+console.log("My favorite programming language is " + favoriteLanguage + ".");
+
+let codingFact = "I am very good at " + favoriteLanguage + ".";
+console.log(codingFact);
+
+codingFact = favoriteLanguage + " is very popular.";
+console.log(codingFact);
+
+
+codingFact = "Many developers love " + favoriteLanguage + "!";
+console.log(codingFact);
+
+console.log("It was fun sharing these facts with you. Goodbye! - " + botName + " from " + botLocation + ".");
+
+
+
+
